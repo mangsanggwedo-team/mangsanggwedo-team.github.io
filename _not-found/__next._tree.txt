@@ -1,4 +1,4 @@
 :HL["/_next/static/chunks/dd1ba87c9356896b.css","style"]
-:HL["/_next/static/chunks/83dd0e26e8db277e.css","style"]
+:HL["/_next/static/chunks/c88247c29fc424cc.css","style"]
 :HL["/images/logo/logo.svg","image"]
-0:{"buildId":"DzJCa2z-NHB8Bjv5jpsxF","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"/_not-found","paramType":null,"paramKey":"/_not-found","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"Kv4FnWcKcwJmOZKXc4Die","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"/_not-found","paramType":null,"paramKey":"/_not-found","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

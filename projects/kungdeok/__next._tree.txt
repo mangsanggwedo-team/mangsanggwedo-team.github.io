@@ -1,6 +1,6 @@
 :HL["/_next/static/chunks/dd1ba87c9356896b.css","style"]
-:HL["/_next/static/chunks/83dd0e26e8db277e.css","style"]
+:HL["/_next/static/chunks/c88247c29fc424cc.css","style"]
 :HL["/_next/static/media/e3f8ce51f070095b-s.p.ece80e44.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/images/logo/logo.svg","image"]
-:HL["/images/v2/kungdeok-figures.jpg","image"]
-0:{"buildId":"DzJCa2z-NHB8Bjv5jpsxF","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"projects","paramType":null,"paramKey":"projects","hasRuntimePrefetch":false,"slots":{"children":{"name":"id","paramType":"d","paramKey":"kungdeok","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["/images/v2/kungdeok-cover.jpg","image"]
+0:{"buildId":"Kv4FnWcKcwJmOZKXc4Die","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"projects","paramType":null,"paramKey":"projects","hasRuntimePrefetch":false,"slots":{"children":{"name":"id","paramType":"d","paramKey":"kungdeok","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
