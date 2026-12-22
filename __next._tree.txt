@@ -6,4 +6,4 @@
 :HL["/images/v2/hagentos-cover-b.jpg","image"]
 :HL["/images/v2/jbyond-cover.jpg","image"]
 :HL["/images/v2/local-cover.jpg","image"]
-0:{"buildId":"Kv4FnWcKcwJmOZKXc4Die","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"R4COUfAgVx3XrIiu0x9zw","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
