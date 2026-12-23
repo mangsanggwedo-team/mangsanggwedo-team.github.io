@@ -1,6 +1,6 @@
 :HL["/_next/static/chunks/dd1ba87c9356896b.css","style"]
-:HL["/_next/static/chunks/86ede29b507792ae.css","style"]
+:HL["/_next/static/chunks/3f3aa052c532dbe3.css","style"]
 :HL["/_next/static/media/e3f8ce51f070095b-s.p.ece80e44.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/images/logo/logo.svg","image"]
 :HL["/images/team/youngwook.jpg","image"]
-0:{"buildId":"bZ-S8sGdzCov0n7xye4E0","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"team","paramType":null,"paramKey":"team","hasRuntimePrefetch":false,"slots":{"children":{"name":"id","paramType":"d","paramKey":"youngwook","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"tSXdh1Ss2HVijH8S2ETO4","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"team","paramType":null,"paramKey":"team","hasRuntimePrefetch":false,"slots":{"children":{"name":"id","paramType":"d","paramKey":"youngwook","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
